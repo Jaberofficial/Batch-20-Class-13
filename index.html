@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class-13</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-custom">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="Images/banggomart.png" alt="logo" height="60" width="150">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mt-5 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="custom-nav-link" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="custom-nav-link" href="#">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="custom-nav-link" href="#">Contact Us</a>
+                    </li>
+
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+
+    <!-- Slider/Carousel Start -->
+    <div id="carouselExample" class="carousel slide container">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="Images/carosel-01.jpg" class="d-block w-100 slider-box mt-1" alt="Slider">
+            </div>
+            <div class="carousel-item">
+                <img src="Images/carousel-02.jpg" class="d-block w-100 slider-box mt-1" alt="Slider">
+            </div>
+            <div class="carousel-item">
+                <img src="Images/carousel-03.jpg" class="d-block w-100 slider-box mt-1" alt="Slider">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <!-- Slider/Carousel End -->
+
+
+    <!-- Product Section Start -->
+    <section class="mt-5 container">
+        <h3>Hot Products</h3>
+
+        <div class="row g-3">
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3 ">
+                <div class="card h-100">
+                    <img src="Images/Product-01.jpg" class="card-img-top" alt="product">
+                    <div class="card-body">
+                        <h5 class="card-title ">R Mesh N-302</h5>
+                        <p class="card-text custom-text">
+                            750.00 <del>890.00</del>
+                        </p>
+                        <a href="#" class="btn btn-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3">
+                <div class="card h-100">
+                    <img src="Images/Product-02.jpg" class="card-img-top" alt="product">
+                    <div class="card-body">
+                        <h5 class="card-title">Wireless Bluetooth</h5>
+                        <p class="card- custom-text">
+                            1050.00 <del>1250.00</del>
+                        </p>
+                        <a href="#" class="btn btn-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3">
+                <div class="card h-100">
+                    <img src="Images/Product-03.jpg" class="card-img-top" alt="product">
+                    <div class="card-body">
+                        <h5 class="card-title">Stainless Steel Watch</h5>
+                        <p class="card-text custom-text">
+                            950.00 <del>1100.00</del>
+                        </p>
+                        <a href="#" class="btn btn-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3">
+                <div class="card h-100">
+                    <img src="Images/Product-04.jpg" class="card-img-top" alt="product">
+                    <div class="card-body">
+                        <h5 class="card-title"> Bluetooth Neckband</h5>
+                        <p class="card-text custom-text">
+                            790.00 <del>900.00</del>
+                        </p>
+                        <a href="#" class="btn btn-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3">
+                <div class="card h-100">
+                    <img src="Images/Product-05.jpg" class="card-img-top" alt="product">
+                    <div class="card-body">
+                        <h5 class="card-title">Ultrapods Pro Wireless</h5>
+                        <p class="card-text custom-text">
+                            650.00 <del class="custom-del">750.00</del>
+                        </p>
+                        <a href="#" class="btn btn-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3">
+                <div class="card h-100">
+                    <img src="Images/Product-06.jpg" class="card-img-top" alt="product">
+                    <div class="card-body">
+                        <h5 class="card-title">Air Cooling Fan</h5>
+                        <p class="card-text custom-text">
+                            1050.00 <del class="custom-del">1150.00</del>
+                        </p>
+                        <a href="#" class="btn btn-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3">
+                <div class="card h-100">
+                    <img src="Images/Product-07.jpg" class="card-img-top" alt="product">
+                    <div class="card-body">
+                        <h5 class="card-title">20000mAh Powerbank</h5>
+                        <p class="card-text custom-text">
+                            1590.00 <del class="custom-del">1750.00</del>
+                        </p>
+                        <a href="#" class="btn btn-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3">
+                <div class="card h-100">
+                    <img src="Images/Product-08.jpg" class="card-img-top" alt="product">
+                    <div class="card-body">
+                        <h5 class="card-title">S10 Max Smart Watch</h5>
+                        <p class="card-text custom-text">
+                            1050.00 <del class="custom-del">1250.00</del>
+                        </p>
+                        <a href="#" class="btn btn-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </div>
+
+
+
+    </section>
+
+
+    <section class="mt-5 container">
+        <h3>New Arrival Products</h3>
+
+        <div class="row g-3">
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3 ">
+                <div class="card h-100">
+                    <img src="Images/New-Product-01.jpg" class="card-img-top" alt="product">
+                    <div class="card-body">
+                        <h5 class="card-title ">Aptamil Follow-On Milk </h5>
+                        <p class="card-text custom-text">
+                            3450.00 <del class="custom-del">3800.00</del>
+                        </p>
+                        <a href="#" class="btn btn-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3">
+                <div class="card h-100">
+                    <img src="Images/New-Product-02.webp" class="card-img-top" alt="product">
+                    <div class="card-body">
+                        <h5 class="card-title">Remote Storage Holder</h5>
+                        <p class="card- custom-text">
+                            490.00 <del class="custom-del">590.00</del>
+                        </p>
+                        <a href="#" class="btn btn-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3">
+                <div class="card h-100">
+                    <img src="Images/New-Product-03.jpg" class="card-img-top" alt="product">
+                    <div class="card-body">
+                        <h5 class="card-title">Transparent Power Bank</h5>
+                        <p class="card-text custom-text">
+                            1750.00
+                        </p>
+                        <a href="#" class="btn btn-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3">
+                <div class="card h-100">
+                    <img src="Images/New-Product-04.jpg" class="card-img-top" alt="product">
+                    <div class="card-body">
+                        <h5 class="card-title"> BMW Umbrella</h5>
+                        <p class="card-text custom-text">
+                            750.00 <del class="custom-del">850.00</del>
+                        </p>
+                        <a href="#" class="btn btn-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3">
+                <div class="card h-100">
+                    <img src="Images/New-Product-05.jpg" class="card-img-top" alt="product">
+                    <div class="card-body">
+                        <h5 class="card-title">Muslim Prayer JayNamaz</h5>
+                        <p class="card-text custom-text">
+                            750.00 <del class="custom-del">900.00</del>
+                        </p>
+                        <a href="#" class="btn btn-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3">
+                <div class="card h-100">
+                    <img src="Images/New-Product-06.jpg" class="card-img-top" alt="product">
+                    <div class="card-body">
+                        <h5 class="card-title">Power Bank 22.5W</h5>
+                        <p class="card-text custom-text">
+                            2490.00
+                        </p>
+                        <a href="#" class="btn btn-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3">
+                <div class="card h-100">
+                    <img src="Images/New-Product-07.jpg" class="card-img-top" alt="product">
+                    <div class="card-body">
+                        <h5 class="card-title">সজনে পাতার গুড়া</h5>
+                        <p class="card-text custom-text">
+                            490.00 <del class="custom-del">590.00</del>
+                        </p>
+                        <a href="#" class="btn btn-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3">
+                <div class="card h-100">
+                    <img src="Images/New-Product-08.jpg" class="card-img-top" alt="product">
+                    <div class="card-body">
+                        <h5 class="card-title">শাহী গরম মশলা</h5>
+                        <p class="card-text custom-text">
+                            1200.00 <del class="custom-del">1350.00</del>
+                        </p>
+                        <a href="#" class="btn btn-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- Product Section End -->
+
+
+    <!-- Footer Start -->
+    <Footer class="mt-5 container-fluid bg-dark text-light">
+
+
+        <div class="row g-4 ms-4">
+            <div class="col-12 coll-sm-6 col-md-4 col-lg-4">
+                <img src="Images/banggomart.png" alt="logo" height="60" width="150" class="mt-2 mb-4">
+                <p><b>Address:</b></p>
+                <p class="custom-footer-text">Uttara,Dhaka</p>
+                <p><b>Phone:</b></p>
+                <p class="custom-footer-text"> +88013759588584</p>
+                <p><b>Email: </b></p>
+                <p class="custom-footer-text">bongomart@gmail.com</p>
+            </div>
+
+
+            <div class="col-12 coll-sm-6 col-md-4 col-lg-4">
+                <p><b>Company</b></p>
+                <a class="nav-link custom-footer-text mt-4" href="#">About</a>
+                <a class="nav-link custom-footer-text mt-4" href="#">Careers</a>
+                <a class="nav-link custom-footer-text mt-4" href="#">Blog</a>
+                <a class="nav-link custom-footer-text mt-4" href="#">Vendor</a>
+                <a class="nav-link custom-footer-text mt-4" href="#">Dropshipper</a>
+            </div>
+
+
+            <div class="col-12 coll-sm-6 col-md-4 col-lg-4">
+                <p><b>Policy</b></p>
+                <a class="nav- custom-footer-text mt-4" href="#">Privacy Policy</a>
+                <a class="nav-link custom-footer-text mt-4" href="#">Terms & Conditions</a>
+                <a class="nav-link custom-footer-text mt-4" href="#">Refund Policy</a>
+                <a class="nav-link custom-footer-text mt-4" href="#">Payment Policy</a>
+                <a class="nav-link custom-footer-text mt-4" href="#">© 2025 Banggomart™. All Rights Reserved.</a>
+            </div>
+
+
+        </div>
+
+    </Footer>
+    <!-- Footer End -->
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
